@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tigist Dejen | Frontend Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="brand-logo">TD<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Tech Stack</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="nav-cta">Hire / Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="main-wrapper">
+    <!-- 1. HERO & ABOUT SECTION (With softwaredeveloper.png) -->
+    <section id="home" class="hero-card">
+      <div class="hero-content">
+        <div class="status-pill">
+          <span class="pulse-dot"></span>
+          Available for Frontend Developer Internships
+        </div>
+        <h1>Hi, I'm <span class="highlight">Tigist Dejen</span></h1>
+        <p class="hero-role">Fourth-Year Software Engineering Student & Frontend Developer</p>
+        <p class="hero-description" id="about">
+          Based in Bahir Dar, Ethiopia, I design and build clean, responsive, and user-focused
+          web interfaces. Passionate about modern frontend development, interactive UI, and turning
+          ideas into smooth web experiences.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">Explore My Work</a>
+          <a href="https://github.com/tigistdejen77-cmyk" target="_blank" rel="noopener" class="btn-outline">
+            GitHub Profile ↗
+          </a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric-item">
+            <strong>4th Year</strong>
+            <span>Software Eng.</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <strong>Frontend</strong>
+            <span>HTML • CSS • JS • React</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <strong>Live Apps</strong>
+            <span>Netlify</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="image-frame">
+          <img
+            src="softwaredeveloper.png"
+            alt="Tigist Dejen - Frontend Developer"
+            class="developer-photo"
+          />
+          <div class="floating-badge">
+            <span class="badge-icon">⚡</span>
+            <div>
+              <strong>Frontend Developer</strong>
+              <small>HTML • CSS • JavaScript • React</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. TECH STACK & CAPABILITIES SECTION -->
+    <section id="skills" class="skills-section">
+      <div class="section-heading">
+        <span class="eyebrow">Capabilities</span>
+        <h2>Core Technologies & Tools</h2>
+      </div>
+
+      <!-- CSS 70%, HTML 60%, JS 60% Proficiency Bars -->
+      <div class="proficiency-card">
+        <div class="skill-progress-item">
+          <div class="skill-progress-header">
+            <span>CSS</span>
+            <strong>70%</strong>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" style="width: 70%;"></div>
+          </div>
+        </div>
+
+        <div class="skill-progress-item">
+          <div class="skill-progress-header">
+            <span>HTML</span>
+            <strong>60%</strong>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" style="width: 60%;"></div>
+          </div>
+        </div>
+
+        <div class="skill-progress-item">
+          <div class="skill-progress-header">
+            <span>JS</span>
+            <strong>60%</strong>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" style="width: 60%;"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>Core Frontend</h3>
+          <div class="tags">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript (ES6+)</span>
+            <span>React</span>
+            <span>Responsive UI</span>
+          </div>
+        </div>
+
+        <div class="skill-box">
+          <h3>UI & API Integration</h3>
+          <div class="tags">
+            <span>Figma Wireframing</span>
+            <span>REST API Fetch</span>
+            <span>DOM Manipulation</span>
+            <span>Interactive Components</span>
+          </div>
+        </div>
+
+        <div class="skill-box">
+          <h3>Tools & Deployment</h3>
+          <div class="tags">
+            <span>Git & GitHub</span>
+            <span>Vite</span>
+            <span>Netlify</span>
+            <span>Vercel</span>
+            <span>VS Code</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FEATURED PROJECTS (Calculator + Bilingual Daily Quotes) -->
+    <section id="projects" class="projects-section">
+      <div class="section-heading">
+        <span class="eyebrow">Selected Work</span>
+        <h2>Previous Projects</h2>
+      </div>
+
+      <div class="projects-list">
+        <!-- Project 1: Tigist Calculator with compact appreview.png -->
+        <article class="project-card featured">
+          <div class="project-thumb-wrap" title="Click to preview image">
+            <img
+              src="apppreview.png"
+              alt="Tigist Calculator App Preview"
+              class="project-thumb"
+              id="calcPreviewImg"
+            />
+            <span class="zoom-hint">Preview</span>
+          </div>
+
+          <div class="project-info">
+            <div class="project-top">
+              <div>
+                <span class="project-category">Frontend Web App</span>
+                <h3>Tigist Calculator</h3>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://tigistcalculator.netlify.app"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn-sm-primary"
+                >
+                  Open Live ↗
+                </a>
+                <button type="button" class="btn-sm-secondary" id="toggleDemoBtn">
+                  Quick Test
+                </button>
+              </div>
+            </div>
+
+            <p class="project-summary">
+              A clean, responsive arithmetic web application deployed on Netlify with real-time
+              input validation, intuitive UI controls, and instant calculation results.
+            </p>
+
+            <div class="project-tech">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Netlify</span>
+            </div>
+
+            <!-- Interactive Quick Test Drawer inside the card -->
+            <div class="quick-demo hidden" id="quickDemoBox">
+              <div class="demo-inputs">
+                <input type="number" id="num1" placeholder="First number" step="any" />
+                <select id="operator">
+                  <option value="+">+</option>
+                  <option value="-">−</option>
+                  <option value="*">×</option>
+                  <option value="/">÷</option>
+                </select>
+                <input type="number" id="num2" placeholder="Second number" step="any" />
+                <button type="button" class="btn-sm-primary" id="runCalcBtn">=</button>
+              </div>
+              <div class="demo-output" id="demoResult">Result: 0</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Bilingual Daily Quotes App -->
+        <article class="project-card">
+          <div class="project-icon-thumb">
+            <span>“ ”</span>
+          </div>
+
+          <div class="project-info">
+            <div class="project-top">
+              <div>
+                <span class="project-category">Frontend Web App</span>
+                <h3>Bilingual Daily Quotes</h3>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://tigist-quotes-app.netlify.app/"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn-sm-primary"
+                >
+                  Open Live ↗
+                </a>
+                <a
+                  href="https://github.com/tigistdejen77-cmyk/tigist-quotes-app"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn-sm-secondary"
+                >
+                  GitHub
+                </a>
+              </div>
+            </div>
+
+            <p class="project-summary">
+              Interactive bilingual daily quotes web application hosted on Netlify featuring
+              dynamic quote display, clean typography, and smooth user interaction.
+            </p>
+
+            <div class="project-tech">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Netlify</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. CONTACT & INTERNSHIP CTA -->
+    <footer id="contact" class="contact-card">
+      <div>
+        <h2>Let's Build Something Great Together</h2>
+        <p>
+          If you are willing to work together on frontend development, internship opportunities,
+          or web projects, feel free to reach out via email at
+          <a href="mailto:tigistdejen77@gmail.com" class="contact-email-link">tigistdejen77@gmail.com</a>.
+        </p>
+      </div>
+      <div class="contact-actions">
+        <a href="mailto:tigistdejen77@gmail.com?subject=Frontend%20Collaboration%20%2F%20Internship" class="btn-white">
+          Send Email ✉
+        </a>
+        <a href="https://github.com/tigistdejen77-cmyk" target="_blank" rel="noopener" class="btn-white-outline">
+          View GitHub
+        </a>
+        <button type="button" class="btn-white-outline" id="copyEmailBtn">
+          Copy Email
+        </button>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Image Lightbox Modal for appreview.png -->
+  <div class="modal-backdrop hidden" id="imageModal">
+    <div class="modal-content">
+      <button type="button" class="modal-close" id="closeModalBtn">×</button>
+      <img src="apppreview.png" alt="Tigist Calculator Full Preview" />
+      <p>Tigist Calculator — App Interface Preview</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
